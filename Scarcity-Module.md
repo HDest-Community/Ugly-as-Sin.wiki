@@ -15,7 +15,7 @@ As higher scarcity levels can prove *very* punishing due to the loss of ammo and
 * Boxes of ammo are replaced by loose rounds and partially-filled boxes. Rocket grenade boxes may be replaced with armed/dud grenades (which can explode on their own, be warned).
 * Medikits are "broken open", into the auto-suture gun (sutures and Second Flesh within the gun are randomly reduced), stimpacks, and new Second Flesh modules (see next section). Stimpacks and zerk packs are broken open and may spawn either used or still-working loose injectors.
 * Bundles of frag grenades may have some grenades "used", leaving just the pins/spoons.
-* Automaps and lite-amp goggles are replaced with glitched/broken or completely smashed versions (see next section).
+* Automaps and lite-amp goggles are replaced with glitched/broken versions (see next section).
 
 The following examples describe what happens with various combinations of **Scarcity** and **Overspawn**:
 
@@ -32,7 +32,7 @@ In an attempt to make scarcity more interesting, some items have been replaced o
 * Medikits: The auto-suture gun now has *reloadable* Second Flesh modules, which may be removed from the currently-held medikit with the `Unload` key, and inserted with the `AltReload` key. Modules may also spawn near broken-open medikits. 
 * Automap: Now comes in "glitched" and "broken" variants.
   * Glitched automaps have a flickering screen and will fail to pickup the screen is dark, so wait for it to flicker on.
- * Broken automaps simply have a blank screen, but can often be coaxed into a working/glitched state by repeated pickup attempts
+  * Broken automaps simply have a blank screen, but can often be coaxed into a working/glitched state by repeated pickup attempts
 * Lite-Amp: The NVGs / lite-amp goggles now come in "glitched", "broken", and "smashed" variants, determined by an internal "brokenness" variable which can range from 0-500. The calculation to determine this value is complex, but is influenced by the **Overspawn** setting (higher overspawn == lower brokenness).
   * Glitched goggles (0-400 broken) may still be picked up and used, but will flicker badly (as if the battery were low).
   * Broken goggles (400-450 broken) may be picked up and used, but provide no light amplification and are basically only useful as green sunglasses. In the future, these may be repaired with the proper components or by changing maps, and so will still be worth picking up.
