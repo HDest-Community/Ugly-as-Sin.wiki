@@ -1,7 +1,7 @@
 # Settings
 
-* `Scarcity Rate` - The random chance for map-spawned items to be removed / replaced upon map load.
-* `Overspawn Ratio` - Allows for some usable portion or variant to remain in place of the removed item.
+* **Scarcity Rate** - The random chance for map-spawned items to be removed / replaced upon map load.
+* **Overspawn Ratio** - Allows for some usable portion or variant to remain in place of the removed item.
 
 # Mechanics
 
