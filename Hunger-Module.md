@@ -1,6 +1,6 @@
 # Settings
 
-* **Timescale** - Controls the player's hunger and thirst "burn rate", with `1x` being roughly equal to "real time". Suggested values are 10-30x for longer slow-paced games, and 40-70x for shorter faster-paced games. Also affects consumption speed of food/water, and increases the projected number of rations spawned in the level, although the random nature of the spawner and suitability of spawn locations on a given map may lead to either a surplus or deficit of rations. 
+* **Timescale** - Controls the player's hunger and thirst "burn rate", with `1x` being roughly equal to "real time". Suggested values are 10-30x for longer slow-paced games, and 40-70x for shorter fast-paced games. Also affects consumption speed of food/water, and increases the projected number of rations spawned in the level, although the random nature of the spawner and suitability of spawn locations on a given map may lead to either a surplus or deficit of rations. 
 
 # Instructions
 
