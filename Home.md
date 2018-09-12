@@ -2,7 +2,7 @@ Ugly as Sin is a a mod for [Hideous Destructor](https://github.com/MatthewTheGlu
 
 Features are implemented as configurable modules, any of which may be independently enabled or disabled as desired. The following modules are available, please click on the module name to go to that page in the wiki.
 
-* **Hunger** 
+* [**Hunger**](https://github.com/caligari87/Ugly-as-Sin/wiki/Hunger-Module)
 * **Scarcity**
 * **Reloading Kit**
 * **Weapon Sling**
