@@ -2,15 +2,15 @@
 
 * **Timescale** - Controls the player's hunger and thirst "burn rate", with `1x` being roughly equal to "real time". Suggested values are 10-30x for longer slow-paced games, and 40-70x for shorter fast-paced games. Also affects consumption speed of food/water, and increases the projected number of rations spawned in the level, although the random nature of the spawner and suitability of spawn locations on a given map may lead to either a surplus or deficit of rations. 
 
-# Instructions
-
-## Keys
+# Keys
 
 * `Fire` - Hold to scoop, chew, and swallow one bite of food. Release and hold again to repeat.
 * `AltFire` - Hold to drink a mouthful of water. Release and hold again to repeat.
 * `Reload` - Tears open a new ration, if one isn't already open.
 * `Unload` - Dumps the current ration even if food/water remains. All remaining contents will be discarded and *cannot* be retrieved. 
 * `Firemode` - Triggers the current hunger/thirst status manually. Not shown on ingame helptext.
+
+# Mechanics
 
 ## Hunger and Thirst
 During gameplay, the player burns calories and water at a base rate. At `1x` this is approximately 1500 calories and 1500 milliliters per 24 hours while *resting* (standing still, doing nothing). Additional burn occurs any time the player's fatigue level is raised by sprinting, dashing, sliding, crouching, standing up, jumping, leaping, etc. 
