@@ -8,3 +8,5 @@ Features are implemented as configurable modules, any of which may be independen
 * **Weapon Sling**
 * **Fragshard Reducer**
 * **Friendly Marines**
+* **Advanced AI**
+* [**Incapacitation**](https://github.com/caligari87/Ugly-as-Sin/wiki/Incapacitation-Module)
