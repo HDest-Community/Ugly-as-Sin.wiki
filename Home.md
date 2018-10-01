@@ -6,7 +6,7 @@ Features are implemented as configurable modules, any of which may be independen
 * [**Scarcity**](https://github.com/caligari87/Ugly-as-Sin/wiki/Scarcity-Module)
 * **Reloading Kit**
 * **Weapon Sling**
-* **Fragshard Reducer**
+* [**Fragshard Reducer**](https://github.com/caligari87/Ugly-as-Sin/wiki/Fragshard-Reducer)
 * **Friendly Marines**
 * **Advanced AI**
 * [**Incapacitation**](https://github.com/caligari87/Ugly-as-Sin/wiki/Incapacitation-Module)
