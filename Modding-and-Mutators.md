@@ -6,4 +6,4 @@ Note: Examples are provided as gists where possible. Downloaded files will have 
 
 # Mutator examples
 
-* [**Loot Extender**](https://gist.github.com/caligari87/874bd00f6ec6fb55cd7688c0374fc806) - A mutator for the Corpse Looting module. Injects a blue potion to the `DragonGuard` class loot list. [[Download]](https://gist.github.com/caligari87/874bd00f6ec6fb55cd7688c0374fc806/archive/94f4993f025dfd0682cc2462e7939c050082d4fd.zip)
+* [**Loot Extender**](https://gist.github.com/caligari87/874bd00f6ec6fb55cd7688c0374fc806) - A mutator for the Corpse Looting module. Injects a blue potion to the `DragonGuard` class loot list. [[Download](https://gist.github.com/caligari87/874bd00f6ec6fb55cd7688c0374fc806/archive/94f4993f025dfd0682cc2462e7939c050082d4fd.zip)]
