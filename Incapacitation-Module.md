@@ -26,7 +26,7 @@ Incapacitated players must rely on their teammates to revive them. While this is
 * Use a **medikit** or **bandages** to stabilize the downed player by patch any open wounds and stopping bleeding. 
 * Once the player is stabilized, use a **stim** to give them a shot of adrenaline and get them back on their feet.
 
-**Note:** A player incapacitated or revived will have suffered a severe shock. This causes them to immediately absorb all the stim in their system! A recently revived player will often need a second stim in order to get back into the fight.
+**Warning:** Players no longer lose all stim on death/revive. Make sure to check with a player and see when they last injected a stim, or you might overdose them!
 
 **Warning:** It is possible to stim a player back onto their feet without healing them first. Indeed this might be preferable in order to get another gun into the fight quicker. However, a player that did not receive proper medical attention first might be in danger of immediately bleeding out! Care should be taken to assess the status of the patient before making any hasty revives.
 
