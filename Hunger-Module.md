@@ -6,7 +6,7 @@
 # Mechanics
 
 ## Hunger and Thirst
-During gameplay, the player burns calories and water at a base rate. At `1x` this is approximately 1500 calories and 1500 milliliters per 24 hours while *resting* (standing still, doing nothing). Additional burn occurs any time the player's fatigue level is raised by sprinting, dashing, sliding, crouching, standing up, jumping, leaping, etc. Note that fatigue burns water faster than food, so make sure to stay hydrated if you're sprinting and jumping a lot.
+During gameplay, the player burns calories and water at a base rate. At `1x` this is approximately 1500 calories and 1500 milliliters per 24 hours while *resting* (standing still, doing nothing). Additional burn occurs any time the player's fatigue level is raised by sprinting, dashing, sliding, crouching, standing up, jumping, leaping, etc. Note that short-term fatigue burns water faster than calories, so make sure to stay hydrated if you're sprinting and jumping a lot.
 
 ## Status Messages
 The player will periodically receive various messages indicating their hunger or thirst status. These will vary, and can contain several different phrases depending on the player's current hunger/thirst and how long it's been since the player last ate or drank. For the curious, status messages are defined in [`HungerStatus()`](https://github.com/caligari87/Ugly-as-Sin/blob/master/modules/hunger/tracker.zsc#L78) and [`ThirstStatus()`](https://github.com/caligari87/Ugly-as-Sin/blob/master/modules/hunger/tracker.zsc#L102).
