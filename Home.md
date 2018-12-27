@@ -4,7 +4,6 @@ Features are implemented as configurable modules, any of which may be independen
 
 * [**Hunger**](https://github.com/caligari87/Ugly-as-Sin/wiki/Hunger-Module)
 * [**Scarcity**](https://github.com/caligari87/Ugly-as-Sin/wiki/Scarcity-Module)
-* **Reloading Kit**
 * **Weapon Sling**
 * [**Fragshard Reducer**](https://github.com/caligari87/Ugly-as-Sin/wiki/Fragshard-Reducer)
 * **Friendly Marines**
